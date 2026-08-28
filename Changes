@@ -1,6 +1,7 @@
 CHANGES
 -------
-  2.217 1 February 2027
+
+  2.224 28 August 2026
 
     * put "use private::MakeUtil;" back into Makefile.PL
       Fri Aug 28 15:01:27 2026 +0100
@@ -31,7 +32,7 @@ CHANGES
       a13bbd5eb87c614abe22e97e7c0aa340a04b29ef
 
 
-  2.217 1 February 2027
+  2.217 1 February 2026
 
     * Update release date in README
       Sun Feb 1 11:18:34 2026 +0000

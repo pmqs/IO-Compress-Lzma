@@ -46,7 +46,7 @@ jobs:
       - name: Perl version
         run: perl -V
       - name: Install dependencies
-        run: cpanm --quiet --installdeps --with-configure --notest .
+        run: cpanm --verbose --installdeps --with-configure --notest .
       - name: Build
         run: perl Makefile.PL && make
       - name: Test

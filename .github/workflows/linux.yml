@@ -45,6 +45,8 @@ jobs:
           perl-version: ${{ matrix.perl }}
       - name: Perl version
         run: perl -V
+      - name: lzma library
+        run: sudo apt install liblzma-dev
       - name: Install dependencies
         run: cpanm --verbose --installdeps --with-configure --notest .
       - name: Build
